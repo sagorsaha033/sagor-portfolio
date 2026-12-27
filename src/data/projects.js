@@ -54,7 +54,7 @@ export const projects = [
     short: 'From raw data to a five-page dashboard.',
     details: ['Data cleaning, feature engineering and exploratory analysis', 'Correlation and significance testing, plus multiple regression', 'Five-page interactive Streamlit dashboard'],
     github: 'https://github.com/sagorsaha033/Electric-Vehicle-Market-Analysis',
-    demo: '',
+    demo: 'https://electric-vehicle-market-analysis-cq7jvrvwbdhpaaaib99pru.streamlit.app/',
   },
   {
     title: 'CycleGAN vs FUnIE-GAN', tag: 'Computer Vision',
@@ -62,7 +62,6 @@ export const projects = [
     short: 'Comparing GANs for underwater image enhancement.',
     details: ['Fast underwater image enhancement', 'Real-time underwater image processing', 'Image sharpening'],
     github: 'https://github.com/sagorsaha033/Computer-Vision-Pattern-Recognition',
-    demo: '',
   },
   {
     title: 'Face Recognition System', tag: 'Computer Vision',
@@ -70,7 +69,6 @@ export const projects = [
     short: 'Face detection with automated attendance tracking.',
     details: ['Detects faces', 'Tracks attendance automatically', 'Processes image data'],
     github: 'https://github.com/sagorsaha033/Computer-Vision-Pattern-Recognition/tree/main/Face%20Recognization%20System',
-    demo: '',
   },
   {
     title: 'Blood Bank Management System', tag: 'Software',
@@ -78,6 +76,5 @@ export const projects = [
     short: 'Donor registration and blood inventory management.',
     details: ['Donor registration system', 'Blood inventory management', 'Database record tracking'],
     github: 'https://github.com/sagorsaha033/CSharp-Blood-Bank-Management-System',
-    demo: '',
   },
 ]
