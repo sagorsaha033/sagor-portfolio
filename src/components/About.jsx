@@ -3,7 +3,7 @@ import { BarChart3, BrainCircuit, BriefcaseBusiness, Code2, Eye } from 'lucide-r
 
 const interests = [[BrainCircuit, 'Machine Learning & AI'], [BarChart3, 'Data Analytics & BI'], [Eye, 'Computer Vision'], [Code2, 'Software Development'], [BriefcaseBusiness, 'Business Analysis']]
 const facts = [
-  ['Education', 'BSc in CSE, American International University-Bangladesh, 2026 (CGPA 3.10/4.00)'],
+  ['Education', 'BSc in CSE, American International University-Bangladesh, 2026'],
   ['Now', 'Apprentice Lift Sales Tender at Walton Hi-Tech Industries PLC, analyzing real tender data and building tools around it'],
   ['Before', 'Software Intern at Ray Advertising, building responsive interfaces with Tailwind CSS, MVC and .NET'],
 ]

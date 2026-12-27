@@ -10,7 +10,7 @@ export const experience = [
 ]
 
 export const education = [
-  { title: 'BSc in Computer Science & Engineering', place: 'American International University-Bangladesh', meta: '2026 · CGPA 3.10/4.00' },
+  { title: 'BSc in Computer Science & Engineering', place: 'American International University-Bangladesh', meta: '2026' },
   { title: 'HSC in Science', place: 'Government Shah Sultan College, Bogura', meta: '2019 · GPA 4.75/5.00' },
   { title: 'SSC in Science', place: 'Pre Cadet High School, Bogura', meta: '2017 · GPA 5.00/5.00' },
 ]
