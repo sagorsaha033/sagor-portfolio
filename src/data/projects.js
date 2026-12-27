@@ -38,7 +38,7 @@ export const projects = [
     short: '84.6% accuracy, 0.79 cross-validation ROC-AUC.',
     details: ['End-to-end pipeline on 614 loan applications', 'Covers data cleaning through deployment', 'Tuned Random Forest: 84.6% accuracy and 0.79 cross-validation ROC-AUC'],
     github: 'https://github.com/sagorsaha033/Loan-Approval-Prediction-Banking-Risk-Analysis-System',
-    demo: '',
+    demo: 'https://loanapprovalpredictionbankingriskanalysis.streamlit.app/',
   },
   {
     title: 'Customer Churn Analysis', tag: 'Analytics',
@@ -46,7 +46,7 @@ export const projects = [
     short: 'Churn drivers across 7,032 telecom customers.',
     details: ['Analyzed 7,032 telecom customers with SQL and Python', 'Identified churn drivers', 'Interactive dashboard with KPIs and filters, deployed on Streamlit Cloud'],
     github: 'https://github.com/sagorsaha033/Customer-Churn-Analysis-Project',
-    demo: '',
+    demo: 'https://customer-churn-analysis-project-um7llddm6kagndb5wkunni.streamlit.app/',
   },
   {
     title: 'Electric Vehicle Market Analysis', tag: 'Analytics',
