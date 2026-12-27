@@ -1,0 +1,7 @@
+@import "tailwindcss";
+html{scroll-behavior:smooth}
+body{background:#050816;color:#F8FAFC;font-family:Sora,system-ui,sans-serif;overflow-x:hidden}
+.grad{background:linear-gradient(90deg,#00A8FF,#8B5CF6,#00A8FF);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite}
+.ring{position:absolute;inset:-14px;border-radius:999px;background:conic-gradient(transparent 40%,#00A8FF,#8B5CF6,transparent);-webkit-mask:radial-gradient(farthest-side,#0000 calc(100% - 4px),#000 0);mask:radial-gradient(farthest-side,#0000 calc(100% - 4px),#000 0);animation:spin 7s linear infinite}
+@keyframes flow{to{background-position:200%}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.grad,.ring{animation:none}}
