@@ -28,9 +28,9 @@ export default function Hero() {
       </div>
 
       <motion.div {...up(2)} className="relative mx-auto h-120 w-full max-w-lg sm:h-150">
-        <div className="absolute left-1/2 top-4 aspect-square w-[92%] -translate-x-1/2 rounded-full border border-[#00A8FF]/50 bg-[radial-gradient(circle,#2563eb66,transparent_70%)] shadow-[0_0_80px_#2563eb55]" />
+        <div className="motion-safe:animate-pulse [animation-duration:4s] absolute left-1/2 top-4 aspect-square w-[92%] -translate-x-1/2 rounded-full border border-[#00A8FF]/50 bg-[radial-gradient(circle,#2563eb66,transparent_70%)] shadow-[0_0_80px_#2563eb55]" />
         <div className={`${orbit} [clip-path:inset(-40px_-40px_50%_-40px)]`} />
-        <img src="/images/sagor.png" alt="Sagor Saha" className="relative z-10 size-full object-contain object-bottom mask-b-from-80%" />
+        <motion.img src="/images/sagor.png" alt="Sagor Saha" animate={{ y: [0, -12, 0] }} transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }} className="relative z-10 size-full object-contain object-bottom mask-b-from-80%" />
         <div className={`${orbit} z-20 [clip-path:inset(50%_-40px_-40px_-40px)]`} />
         <ul className="absolute -right-4 top-20 z-30 hidden space-y-1 rounded-lg border-l border-[#00A8FF]/60 bg-[#0B1120]/60 px-5 py-4 text-sm backdrop-blur sm:block xl:-right-16">
           {words.map(w => <li key={w}>{w}</li>)}
